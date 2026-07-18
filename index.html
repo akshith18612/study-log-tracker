@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Study Log — Weekly Habit Register</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="wrap">
+
+  <header>
+    <div class="title-block">
+      <p class="eyebrow">B.Tech · 3rd Year</p>
+      <h1>Study Log</h1>
+      <p class="reg-number">Weekly Habit Register — No. 01</p>
+    </div>
+    <div class="header-stats">
+      <div class="stat-chip streak">
+        <div class="num" id="streakNum">0</div>
+        <div class="lbl">Day streak</div>
+      </div>
+      <div class="stat-chip today">
+        <div class="num" id="weekPct">0%</div>
+        <div class="lbl">Week filled</div>
+      </div>
+    </div>
+  </header>
+
+  <div class="today-panel">
+    <div class="ring-box">
+      <svg width="74" height="74" viewBox="0 0 74 74">
+        <circle class="ring-bg" cx="37" cy="37" r="29"/>
+        <circle class="ring-fg" id="ringFg" cx="37" cy="37" r="29"
+                stroke-dasharray="182.2" stroke-dashoffset="182.2"/>
+      </svg>
+      <div class="ring-label" id="ringLabel">0/7</div>
+    </div>
+    <div class="today-text">
+      <p class="day-name" id="todayName">Today</p>
+      <p id="todaySub">Stamp off each habit as you complete it.</p>
+    </div>
+  </div>
+
+  <div class="grid-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th class="habit-col">Habit block</th>
+          <th data-day="0">Mon</th>
+          <th data-day="1">Tue</th>
+          <th data-day="2">Wed</th>
+          <th data-day="3">Thu</th>
+          <th data-day="4">Fri</th>
+          <th data-day="5">Sat</th>
+          <th data-day="6">Sun</th>
+        </tr>
+      </thead>
+      <tbody id="gridBody"></tbody>
+    </table>
+  </div>
+
+  <div class="footer-row">
+    <p class="note">Tap a cell to stamp a habit as done for that day. Streak counts consecutive fully-stamped days starting from Monday. Progress is saved automatically in this browser.</p>
+    <button class="reset-btn" id="resetBtn">Reset week</button>
+  </div>
+
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
